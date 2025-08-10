@@ -1,4 +1,4 @@
-# first line: 22
+# first line: 21
 @memory.cache
 def dixi_get(url):
     response = requests.get(url, headers=headers, timeout=10)
@@ -8,8 +8,8 @@ def dixi_get(url):
 
     start_res = ans.find("initElementData") + len("initElementData") + 1
     ans = ans[start_res:]
-    end_res = ans.find("})") + 1
-    ans = ans[:end_res]
+    end_res = ans.find(',"renderedProps"')
+    ans = ans[:end_res] + "}"
 
     json_res = json.loads(ans)
     # .encode('latin-1').decode('unicode-escape')

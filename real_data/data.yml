@@ -1,0 +1,198 @@
+
+Пюре_сухое:
+    value: 340-5.5-0.2-79
+    cost: 150
+    servings: 10
+    weight: 400
+    place: Лента
+    volume: 3
+
+
+Молоко_сухое:
+    value: 480-26-26-40
+    cost: 300
+    weight: 300
+    place: Лента
+    volume: 2.5
+
+Сухой_суп:
+    value: 260-7-1-70
+    cost: 80
+    weight: 70
+    volume: 1
+ 
+Рис_увелка:
+  cost: 0
+  weight: 400
+  place: —
+  volume: 0.3
+  servings: 5
+  value: 340-8-1-72
+
+
+Кисель:
+  cost: 50
+  weight: 190
+  servings: 4
+  value: 360-0-0-91
+  volume: 0.5
+
+
+Какао-порошок:
+  dixi: "https://dixy.ru/catalog/chay-kofe-kakao/kakao-shokolad/10A0030825/"
+
+Чечевица:
+  dixi: "https://dixy.ru/catalog/bakaleya/krupy-bobovye/2000411026/"
+
+Рис_плов:
+  dixi: "https://dixy.ru/catalog/bakaleya/krupy-bobovye/2000274400/"
+
+Лук:
+  dixi: "https://dixy.ru/catalog/ovoshchi-frukty/ovoshchi/10E0074356/"
+  servings: null
+
+Конфеты_крокант:
+  volume: 2
+  servings: null
+  dixi: "https://dixy.ru/catalog/konditerskie-izdeliya-torty/konfety-vesovye/2000234152/"
+
+Конфеты_лилия:
+  volume: 2
+  servings: null
+  dixi: "https://dixy.ru/catalog/konditerskie-izdeliya-torty/konfety-vesovye/2000234072/"
+
+Сахар:
+  dixi: https://dixy.ru/catalog/bakaleya/sakhar/2000214171/
+  servings: null
+
+Козинаки:
+  volume: 1.5
+  servings: 6
+  dixi: "https://dixy.ru/catalog/konditerskie-izdeliya-torty/vostochnye-sladosti/2000273750/"
+
+Курага:
+  volume: 1.5
+  dixi: "https://dixy.ru/catalog/eksklyuzivno-v-diksi/bakaleya/2000593483/"
+
+Спортсмесь:
+  volume: 1.5
+  dixi: "https://dixy.ru/catalog/dlya-zdorovogo-pitaniya/orekhi-sukhofrukty/2000419337/"
+  weight: 110
+
+Хлебцы_бор:
+  dixi: "https://dixy.ru/catalog/dlya-zdorovogo-pitaniya/khlebtsy/2000193850/"
+  volume: 2
+
+Хлебцы_греч:
+  dixi: "https://dixy.ru/catalog/dlya-zdorovogo-pitaniya/khlebtsy/2000136520/"
+  volume: 5
+  servings: 10
+
+Сыр:
+  dixi: "https://dixy.ru/catalog/syry/tverdye-syry/2000325241/"
+  
+
+Сосиски:
+  dixi: "https://dixy.ru/catalog/myasnaya-gastronomiya/sosiski-shpikachki/2000189095/"
+  volume: 1.5
+
+Ветчина:
+  dixi: "https://dixy.ru/catalog/myasnaya-gastronomiya/vetchina/2000331563/"
+
+Хлеб_ферм:
+  dixi: "https://dixy.ru/catalog/khleb-i-vypechka/chernyy-seryy-khleb/2000288599/"
+  volume: 2
+
+Батон:
+  dixi: "https://dixy.ru/catalog/khleb-i-vypechka/belyy-khleb/2000180213/"
+  volume: 3
+
+Пшеничка:
+  dixi: https://dixy.ru/catalog/bakaleya/krupy-bobovye/2000292667/
+  volume: 4
+  servings: 5
+
+Греча_пакетики:
+  servings: 8
+  volume: 2
+  dixi: https://dixy.ru/catalog/bakaleya/krupy-bobovye/2000534251/
+  # - https://dixy.ru/catalog/bakaleya/krupy-bobovye/2000219613/ # социальная
+  # - https://dixy.ru/catalog/bakaleya/krupy-bobovye/2000180341/
+
+Греча:
+  dixi: https://dixy.ru/catalog/bakaleya/krupy-bobovye/2000180341/
+
+Рис_пакетики:
+    servings: 8
+    volume: 2
+    dixi: https://dixy.ru/catalog/bakaleya/krupy-bobovye/2000307482/ # пакеты
+    # - https://dixy.ru/catalog/bakaleya/krupy-bobovye/2000274400/
+    # - https://dixy.ru/catalog/bakaleya/krupy-bobovye/2000219612/ # социальный
+
+Перловка:
+  dixi: "https://dixy.ru/catalog/bakaleya/krupy-bobovye/2000242954/"
+
+Хлебцы_бор:
+  dixi: "https://dixy.ru/catalog/dlya-zdorovogo-pitaniya/khlebtsy/2000193850/"
+
+Говядина:
+    dixi: https://dixy.ru/catalog/myasnaya-gastronomiya/myasnye-konservy/2000611731/
+
+Цыпленок:
+    dixi: https://dixy.ru/catalog/myasnaya-gastronomiya/myasnye-konservy/1100074508/
+
+Чай:
+  volume: 5
+  servings: 100
+  dixi: https://dixy.ru/catalog/chay-kofe-kakao/chay-chernyy/2000175074/
+ 
+Изюм:
+  dixi: "https://dixy.ru/catalog/eksklyuzivno-v-diksi/bakaleya/2000599911/"
+  volume: 2
+
+Сгущенка:
+    dixi: https://dixy.ru/catalog/molochnye-produkty-yaytsa/sgushchennoe-moloko/T000025031/
+
+Джем:
+  dixi: "https://dixy.ru/catalog/bakaleya/varene-djemy-siropy/2000611811/"
+  volume: 1.0
+  servings: 8
+
+ 
+Изюм:
+  dixi: "https://dixy.ru/catalog/eksklyuzivno-v-diksi/bakaleya/2000599911/"
+  volume: 2
+
+
+Сосиски_молоч:
+  dixi: "https://dixy.ru/catalog/myasnaya-gastronomiya/sosiski-shpikachki/2000540031/"
+
+Сосиски_сочные:
+  dixi: "https://dixy.ru/catalog/myasnaya-gastronomiya/sosiski-shpikachki/2000528072/"
+
+Мандарины:
+  dixi: "https://dixy.ru/catalog/ovoshchi-frukty/frukty/DI00078763/"
+  servings: null
+
+Абрикосы:
+  dixi: "https://dixy.ru/catalog/ovoshchi-frukty/frukty/2000003792/"
+  servings: null
+
+
+# Comments:
+#     Сосиски:
+#         dixi:
+#             - https://dixy.ru/catalog/myasnaya-gastronomiya/sosiski-shpikachki/2000189095/
+#             - https://dixy.ru/catalog/myasnaya-gastronomiya/sosiski-shpikachki/2000540031/
+
+ 
+Карамельки:
+  dixi: "https://dixy.ru/catalog/konditerskie-izdeliya-torty/konfety-vesovye/2000558991/"
+  volume: 0.5
+  servings: null
+
+Торт_ваф:
+  dixi: "https://dixy.ru/catalog/konditerskie-izdeliya-torty/torty-pirogi/2000402463/"
+  volume: 0.1
+
+
